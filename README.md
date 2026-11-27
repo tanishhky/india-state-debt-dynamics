@@ -1,5 +1,7 @@
 # Growth Paid the Interest
 
+[![tests](https://github.com/tanishhky/india-state-debt-dynamics/actions/workflows/tests.yml/badge.svg)](https://github.com/tanishhky/india-state-debt-dynamics/actions/workflows/tests.yml)
+
 **Debt dynamics of India's 28 states, FY2015-16 to FY2023-24, rebuilt from the Reserve Bank of India's own spreadsheets.**
 
 Between March 2015 and March 2024 the debt of India's 28 states rose from 22.9% to 28.8% of their combined GSDP.
