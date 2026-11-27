@@ -1,0 +1,170 @@
+[
+ {
+  "file": "hb_Table165.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/165T_1112202545BDE67204CB48629EE86AA0435CEF54.XLSX",
+  "bytes": 17094,
+  "sha256": "ff52f48f02925e6ad2d5f31ffe5521b4c17d810e660ae3ca17040bcdf7f8ae50"
+ },
+ {
+  "file": "hb_Table_108.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/108T_111220251942D16B3BED4D73BE851D15D2329168.XLSX",
+  "bytes": 12648,
+  "sha256": "1dd5a612f16c49f95530589072a14fdf64250aa35ac0fbf4c5a73290915e05da"
+ },
+ {
+  "file": "hb_Table_164.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/164T_1112202508BBFFBF092F406D8E7BE60C14A01DAE.XLSX",
+  "bytes": 16149,
+  "sha256": "5e1a742f710e395711ef04a4882cf933c3cf155f5496831b68ede3899e950761"
+ },
+ {
+  "file": "hb_Table_167.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/167T_11122025EE41F2345A274797A45626CCAB6E8B73.XLSX",
+  "bytes": 16141,
+  "sha256": "a2787b0f0a5fd3883e460e5a8cd3f67f384ede1071079fd6148522feb0703bec"
+ },
+ {
+  "file": "hb_Table_168.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/168T_111220256B7415AC1AB24E97B4EECEB4FB7055C0.XLSX",
+  "bytes": 16176,
+  "sha256": "b25a8b6f2ff7ee06e46325ba247e5dfa3069a940c4861c3ccde9c1ce25f8f862"
+ },
+ {
+  "file": "hb_Table_170.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/170T_11122025E2A2E05C2A25473C8E251FB4288FFD88.XLSX",
+  "bytes": 15883,
+  "sha256": "615f96758e437e2767d6ae4d5898afb12d7d3bb73f79e0e87fc625eae3a6393b"
+ },
+ {
+  "file": "hb_Table_171.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/171T_1112202558897643693142228AC6C769081FB16B.XLSX",
+  "bytes": 15845,
+  "sha256": "0bbd608c776566cf06a5a9dbf3989721fe97caa37f4f5efc1d4d9b10bd99b8b9"
+ },
+ {
+  "file": "hb_Table_174.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/174T_11122025388BD009DAED4B3AA2143E2B82C53795.XLSX",
+  "bytes": 16540,
+  "sha256": "e13247e948ec05189b6833f94a7efdd6fd6709783d6f5d086c6598f514375c97"
+ },
+ {
+  "file": "hb_Table_176.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/176T_11122025C3677C0F132E4DE1A17F2E5AB638101C.XLSX",
+  "bytes": 152727,
+  "sha256": "df4d117b3949b7ebdd1c9b9101dce593515302ba122ccb1b9df5244ed3efd41e"
+ },
+ {
+  "file": "hb_Table_21.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/21T_11122025D994949B48C44B68B4465FBB9ADDFF3D.XLSX",
+  "bytes": 15890,
+  "sha256": "307860e934baa7ce60c76ef9b0086b0007a55d78730e5a77677ff49142bf8f00"
+ },
+ {
+  "file": "hb_Table_22.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/22T_11122025E6BC0CB35180406EAB6E0D49DE51C8E8.XLSX",
+  "bytes": 15621,
+  "sha256": "e7afa1d2a2a227bd68a92614dcf03298da53f4d4e7acaa4b4aa1e5388f74644c"
+ },
+ {
+  "file": "sf_Appendix_Table_1.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/01_APP230120266318663B94AF422D8941472ECF135352.XLSX",
+  "bytes": 13116,
+  "sha256": "69de65e9eecced5a69e9cd924eb8d6ccf1854cfc1d28232c5964fcaaf1423eca"
+ },
+ {
+  "file": "sf_Statement_1.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/01_ST2301202687B411BF84C9411C94867E853ED5A934.XLSX",
+  "bytes": 16468,
+  "sha256": "209cedb6e0c173de0047299b3f15b96b1a28a35a17e18a7e639a8d8975bd28ac"
+ },
+ {
+  "file": "sf_Statement_13.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/13_ST230120265B6803A482FD41179A091F70AF8B6A6A.XLSX",
+  "bytes": 12636,
+  "sha256": "086bd2753166ecbb3289a1027981c8df9074f9addae41f6bb2227046677a5062"
+ },
+ {
+  "file": "sf_Statement_17.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/17_ST2301202683B49BF6F4584A6985B2CCCAA41B020E.XLSX",
+  "bytes": 13593,
+  "sha256": "6aa2a7f82f0710282804b0a376e2416e11596c80dbab7a8dbdd71eb8227a2363"
+ },
+ {
+  "file": "sf_Statement_19.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/19_ST23012026FBFD9DFE4C3F40E0B23C05BD508AB422.XLSX",
+  "bytes": 16862,
+  "sha256": "e5b531973c617540a6656ce7e394c248f45bff4be93383cffeb7e9dbfbc242a2"
+ },
+ {
+  "file": "sf_Statement_2.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/02_ST230120264D7A1D12E7FB4ADEB1C5B3811C0B5774.XLSX",
+  "bytes": 13058,
+  "sha256": "9eb1f4147b7d194b304626c930f499f9ce31d3d00b4594210eae3f6b14ba7406"
+ },
+ {
+  "file": "sf_Statement_20.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/20_ST2301202696AC652FC4CE482EAAD928FC544CD86A.XLSX",
+  "bytes": 14924,
+  "sha256": "d6eeb0124e7bbedb9fa17c8f926aa0cd558e470147df59c8d89493bf2aa42286"
+ },
+ {
+  "file": "sf_Statement_28.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/28_ST230120264F3C6C20DB9B4562B4678D0DCFC1C391.XLSX",
+  "bytes": 15586,
+  "sha256": "053ac37541a484c3738b3245049f7cf7194a1a858dcc420eb64f7bb02a953953"
+ },
+ {
+  "file": "sf_Statement_3.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/03_ST2301202623617F76743C46C3A201E2C9AA959381.XLSX",
+  "bytes": 12890,
+  "sha256": "d9bb25cecb6f486b9fe58dfbbe7adb928c8d24b7418ee1ee3cfdfa0cda6b56b6"
+ },
+ {
+  "file": "sf_Statement_33.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/33_ST23012026BCEB3D627A5F437FB20248AF4A6A7AD7.XLSX",
+  "bytes": 14035,
+  "sha256": "e004831ffe2a9fa2a96767680351a32508d26be60ee3ad7c798f937af2a5d9ff"
+ },
+ {
+  "file": "sf_Statement_35.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/35_ST23012026D3234B5202674B1FA273628917E941DA.XLSX",
+  "bytes": 13453,
+  "sha256": "acc00eed16d56142cd01a785a0bf8cf23ae2c003dd261e0b58f75c17be19c290"
+ },
+ {
+  "file": "sf_Statement_4.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/04_ST2301202610ECD067B89C4D9FA23ECC6244FFC514.XLSX",
+  "bytes": 16251,
+  "sha256": "d23fc051d7be181623220323c2f87d1d9025336502c19e11f38d227c3af07bbe"
+ },
+ {
+  "file": "hb_Table_19.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/19T_11122025B8CC230E4A34431999B4D6A107707BCA.XLSX",
+  "bytes": 15059,
+  "sha256": "1f90818b79f1e53bfcaf90f76ef66e1db6e810ef22076791b049d429a184be15"
+ },
+ {
+  "file": "hb_Table_23.xlsx",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/23T_11122025142A7C614BA04533BA1EE9EC9BCA7DBB.XLSX",
+  "bytes": 16771,
+  "sha256": "cac54346910ebcdeb9fe783660b561d9a6233255a8d003017315cdff543e8c7b"
+ },
+ {
+  "file": "sf_Chapter_III_Demographic.pdf",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/3DEMOGRAPHIC24012659E931DF1506431F9BCB323ABAC3F85D.PDF",
+  "bytes": 693784,
+  "sha256": "39e44460f42d6490e15d9c72b4bcb9547e3054979c40dc4521054965bd7c3446"
+ },
+ {
+  "file": "sf_Chapter_II_Fiscal_Position.pdf",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/2FISCAL24012642BE42DA164C4E9A8ACE154AE1E3B9F0.PDF",
+  "bytes": 1346347,
+  "sha256": "11cbd26b77e1e47f2b0da240c158f0f99b2922b1a0278c963e3818c5c676a0f1"
+ },
+ {
+  "file": "sf_Explanatory_Note.pdf",
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/06EXPLANATORY24012608539CE016444F378E0A5AAB69B04CB8.PDF",
+  "bytes": 83286,
+  "sha256": "b7575c21c3e5aead33ba35c0074364a8f97ffb5356b374fa82953a8529d45489"
+ }
+]

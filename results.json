@@ -1,0 +1,307 @@
+{
+  "window": "FY2015-16 to FY2023-24 (debt end-March 2015 to end-March 2024)",
+  "aggregate": {
+    "d_start": 22.9,
+    "d_end": 28.8,
+    "change": 6.0,
+    "primary_deficit": 11.4,
+    "interest": 15.8,
+    "real_growth": -13.8,
+    "inflation": -9.7,
+    "stock_flow": 2.4,
+    "snowball": -7.7,
+    "i_avg": 7.2,
+    "g_avg": 10.8,
+    "gamma_avg": 6.2,
+    "pi_avg": 4.3
+  },
+  "aggregate_annual": {
+    "2012-13": {
+      "d": 23.28,
+      "dd": -0.63,
+      "i": 7.55,
+      "g": 13.88,
+      "primary_deficit": 0.47,
+      "interest": 1.59,
+      "real_growth": -1.29,
+      "inflation": -1.63,
+      "stock_flow": 0.23
+    },
+    "2013-14": {
+      "d": 22.96,
+      "dd": -0.33,
+      "i": 7.65,
+      "g": 13.43,
+      "primary_deficit": 0.73,
+      "interest": 1.57,
+      "real_growth": -1.42,
+      "inflation": -1.33,
+      "stock_flow": 0.13
+    },
+    "2014-15": {
+      "d": 22.86,
+      "dd": -0.09,
+      "i": 7.7,
+      "g": 9.89,
+      "primary_deficit": 1.16,
+      "interest": 1.61,
+      "real_growth": -1.31,
+      "inflation": -0.76,
+      "stock_flow": -0.8
+    },
+    "2015-16": {
+      "d": 24.53,
+      "dd": 1.66,
+      "i": 7.93,
+      "g": 11.03,
+      "primary_deficit": 1.57,
+      "interest": 1.63,
+      "real_growth": -1.78,
+      "inflation": -0.5,
+      "stock_flow": 0.74
+    },
+    "2016-17": {
+      "d": 25.71,
+      "dd": 1.19,
+      "i": 7.8,
+      "g": 13.0,
+      "primary_deficit": 1.93,
+      "interest": 1.69,
+      "real_growth": -2.11,
+      "inflation": -0.71,
+      "stock_flow": 0.39
+    },
+    "2017-18": {
+      "d": 26.01,
+      "dd": 0.3,
+      "i": 7.6,
+      "g": 11.18,
+      "primary_deficit": 0.76,
+      "interest": 1.76,
+      "real_growth": -1.66,
+      "inflation": -0.93,
+      "stock_flow": 0.36
+    },
+    "2018-19": {
+      "d": 26.15,
+      "dd": 0.14,
+      "i": 7.37,
+      "g": 10.84,
+      "primary_deficit": 0.79,
+      "interest": 1.73,
+      "real_growth": -1.56,
+      "inflation": -0.99,
+      "stock_flow": 0.17
+    },
+    "2019-20": {
+      "d": 27.23,
+      "dd": 1.08,
+      "i": 7.28,
+      "g": 7.36,
+      "primary_deficit": 0.89,
+      "interest": 1.77,
+      "real_growth": -1.07,
+      "inflation": -0.72,
+      "stock_flow": 0.21
+    },
+    "2020-21": {
+      "d": 31.68,
+      "dd": 4.45,
+      "i": 7.18,
+      "g": -0.45,
+      "primary_deficit": 2.13,
+      "interest": 1.96,
+      "real_growth": 1.25,
+      "inflation": -1.13,
+      "stock_flow": 0.23
+    },
+    "2021-22": {
+      "d": 29.74,
+      "dd": -1.93,
+      "i": 6.84,
+      "g": 18.77,
+      "primary_deficit": 0.97,
+      "interest": 1.82,
+      "real_growth": -2.85,
+      "inflation": -2.16,
+      "stock_flow": 0.28
+    },
+    "2022-23": {
+      "d": 28.85,
+      "dd": -0.89,
+      "i": 6.58,
+      "g": 13.92,
+      "primary_deficit": 1.06,
+      "interest": 1.72,
+      "real_growth": -2.07,
+      "inflation": -1.57,
+      "stock_flow": -0.04
+    },
+    "2023-24": {
+      "d": 28.85,
+      "dd": -0.0,
+      "i": 6.59,
+      "g": 11.62,
+      "primary_deficit": 1.28,
+      "interest": 1.7,
+      "real_growth": -2.01,
+      "inflation": -0.99,
+      "stock_flow": 0.02
+    }
+  },
+  "aggregate_years_i_above_g": [
+    "2020-21"
+  ],
+  "n_states": 28,
+  "states_g_above_i": 28,
+  "states_debt_up": 24,
+  "states_snowball_negative": 28,
+  "median": {
+    "change": 7.8,
+    "primary_deficit": 12.4,
+    "interest": 17.0,
+    "real_growth": -13.9,
+    "inflation": -10.9,
+    "stock_flow": 2.8,
+    "snowball": -7.8,
+    "i_avg": 7.0,
+    "g_avg": 10.7
+  },
+  "growth_beats_interest_by_pp_median": 3.3,
+  "largest_increase": {
+    "Arunachal Pradesh": 21.6,
+    "Tamil Nadu": 14.1,
+    "Rajasthan": 13.4,
+    "Meghalaya": 13.3,
+    "Punjab": 13.3
+  },
+  "largest_decrease": {
+    "Mizoram": -14.1,
+    "Gujarat": -3.7,
+    "Tripura": -1.9
+  },
+  "largest_stock_flow": {
+    "Arunachal Pradesh": 25.1,
+    "Nagaland": 11.4,
+    "Odisha": 8.9,
+    "Bihar": 5.7
+  },
+  "gsdp_imputed": [
+    "Gujarat 2023-24"
+  ],
+  "rgsdp_imputed": [
+    "Gujarat 2023-24"
+  ],
+  "gap": {
+    "states_needing_more": [
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Haryana",
+      "Himachal Pradesh",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "West Bengal"
+    ],
+    "n_needing_more": 19,
+    "n_needing_more_2324_only": 22,
+    "n_needing_more_budget_2526": 21,
+    "median_required_pp": 4.5,
+    "median_delivered_pp": 3.3,
+    "n_primary_deficit_3y": 23
+  },
+  "revisions": {
+    "gfd_2425_be_to_re_median_pct": 10.5,
+    "gfd_2425_share_revised_up": 71.0,
+    "gfd_2425_all_states_pct": 11.7,
+    "gfd_2425_all_states_crore": 122023.0,
+    "gfd_2324_re_to_a_median_pct": -16.0,
+    "gfd_2324_share_above_re": 25.0,
+    "gfd_2324_all_states_pct": -15.4,
+    "gfd_2324_all_states_crore": -159624.0,
+    "co_2324_re_to_a_median_pct": -13.0,
+    "co_2324_share_underspent": 86.0,
+    "co_2324_all_states_crore": -120564.0,
+    "rd_2324_all_states_crore": -47457.0,
+    "co_2425_all_states_pct": -1.2,
+    "bihar": {
+      "gfd_be_2425": 29095.0,
+      "gfd_re_2425": 82478.0,
+      "gfd_re_2324": 76466.0,
+      "gfd_a_2324": 35660.0
+    },
+    "co_share_of_2324_shortfall": 76.0
+  },
+  "per_head": {
+    "top5_re_2425": {
+      "Sikkim": 45893.0,
+      "Goa": 25664.0,
+      "Himachal Pradesh": 21079.0,
+      "Mizoram": 21049.0,
+      "Arunachal Pradesh": 20910.0
+    },
+    "bihar_re_2425": 6294.0,
+    "bihar_be_2526": 2463.0,
+    "states_borrowing_for_revenue_gap_over_half": [
+      "Andhra Pradesh",
+      "Haryana",
+      "Kerala",
+      "Punjab",
+      "West Bengal"
+    ]
+  },
+  "liability_composition_2015_2024": {
+    "Arunachal Pradesh": {
+      "total_change_crore": 15696.0,
+      "by_instrument_crore": {
+        "SDLs": 5390.0,
+        "Loans from NABARD": 1337.0,
+        "Loans from Banks and Fls": 1383.0,
+        "Loans and Advances from Centre": 4488.0,
+        "Provident Fund etc.,": 1736.0,
+        "Reserve Funds": 3756.0,
+        "Deposit and Advances": -1020.0
+      }
+    },
+    "Odisha": {
+      "total_change_crore": 85322.0,
+      "by_instrument_crore": {
+        "SDLs": 11835.0,
+        "NSSF": -5309.0,
+        "Loans from NABARD": 15446.0,
+        "Loans from other Institutions": 14485.0,
+        "Loans from Banks and Fls": 29899.0,
+        "Loans and Advances from Centre": 12464.0,
+        "Provident Fund etc.,": 9331.0,
+        "Reserve Funds": 35666.0,
+        "Deposit and Advances": -8453.0
+      }
+    },
+    "Nagaland": {
+      "total_change_crore": 10821.0,
+      "by_instrument_crore": {
+        "SDLs": 8685.0,
+        "Loans and Advances from Centre": 1776.0,
+        "Reserve Funds": 1404.0,
+        "Deposit and Advances": -563.0
+      }
+    }
+  },
+  "aggregate_projection_pct": {
+    "Mar-2025": 28.8,
+    "Mar-2026": 28.6,
+    "Mar-2024": 28.9
+  },
+  "aggregate_mar2024_two_gsdp_sources_pp": -0.02
+}

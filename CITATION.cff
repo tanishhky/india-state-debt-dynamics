@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it."
+title: "Growth Paid the Interest: Debt Dynamics of India's States, FY2015-16 to FY2023-24"
+authors:
+  - family-names: Yadav
+    given-names: Tanishk
+    affiliation: "NYU Tandon School of Engineering"
+date-released: 2026-11-27
+repository-code: "https://github.com/tanishhky/india-state-debt-dynamics"
+license: MIT
