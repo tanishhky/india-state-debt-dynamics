@@ -1,8 +1,21 @@
-# Growth Paid the Interest
+<p align="center">
+  <a href="https://www.tanishkyadav.me/projects/india-state-debt"><img src=".github/readme/banner.svg" width="100%" alt="Growth Paid the Interest. Debt of India's 28 states rose from 22.9% to 28.8% of GSDP, FY2015-24, although every state grew faster than its debt cost. Rebuilt from RBI's own spreadsheets."></a>
+</p>
 
-[![tests](https://github.com/tanishhky/india-state-debt-dynamics/actions/workflows/tests.yml/badge.svg)](https://github.com/tanishhky/india-state-debt-dynamics/actions/workflows/tests.yml)
+<p align="center">
+  <a href="https://github.com/tanishhky/india-state-debt-dynamics/actions/workflows/tests.yml"><img src="https://github.com/tanishhky/india-state-debt-dynamics/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/static/v1?label=data&message=RBI%2C%20vendored%20%2B%20hashed&color=2A2140&labelColor=0B0A11&style=flat-square" alt="Data: RBI, vendored and hashed">
+  <img src="https://img.shields.io/static/v1?label=states&message=28&color=2A2140&labelColor=0B0A11&style=flat-square" alt="28 states">
+  <img src="https://img.shields.io/static/v1?label=license&message=MIT&color=2A2140&labelColor=0B0A11&style=flat-square" alt="MIT">
+  <a href="https://www.tanishkyadav.me/projects/india-state-debt"><img src="https://img.shields.io/static/v1?label=project%20page&message=tanishkyadav.me&color=BF8A24&labelColor=0B0A11&style=flat-square" alt="Project page"></a>
+</p>
 
-**Project page:** [tanishkyadav.me/projects/india-state-debt](https://www.tanishkyadav.me/projects/india-state-debt)
+<p align="center">
+  <b><a href="https://www.tanishkyadav.me/projects/india-state-debt">Project page</a></b> ·
+  <a href="#findings">Findings</a> ·
+  <a href="#method">Method</a> ·
+  <a href="#reproduce">Reproduce</a>
+</p>
 
 **Debt dynamics of India's 28 states, FY2015-16 to FY2023-24, rebuilt from the Reserve Bank of India's own spreadsheets.**
 
@@ -16,6 +29,9 @@ It then asks how much growth the states' current deficits need, and how far thei
 </picture>
 
 ## Findings
+
+<p align="center"><img src=".github/readme/stats.svg" width="100%" alt="Key results: nominal growth beat the effective interest rate in 28 of 28 states; primary deficits added 11.4 points of GSDP; 19 of 28 states need more headroom than the decade delivered; audited 2023-24 deficits came in 1.60 lakh crore rupees below revised estimates."></p>
+
 
 1. **Growth beat interest in every state.** For the 28 states combined, nominal GSDP grew 10.8% a year while debt cost 7.2%. Real growth (6.2% a year) took 13.8 points of GSDP off the debt ratio and inflation (4.3% a year) took another 9.7, more than the 15.8 points interest added.
 2. **Debt rose anyway, because the states kept running primary deficits.** These added 11.4 points and the stock-flow residual 2.4. The ratio rose in 24 of 28 states.
@@ -81,6 +97,9 @@ Small states lead this ranking because their populations are small, so the GSDP-
 
 ## Method
 
+<p align="center"><img src=".github/readme/pipeline.svg" width="100%" alt="Pipeline: raw RBI spreadsheets, audited panel, exact decomposition, growth headroom, budget credibility. Estimates meet only the vintage published after them."></p>
+
+
 With $D$ end-of-year debt, $Y$ nominal GSDP, $PD$ the primary deficit, $IP$ interest paid and $d = D/Y$, the identity $D_t = D_{t-1} + PD_t + IP_t + SFA_t$ gives
 
 $$
@@ -144,4 +163,6 @@ tests/             identities, spot values, point-in-time checks
 
 Code: MIT. Data: Reserve Bank of India and Ministry of Health and Family Welfare publications, reproduced with attribution for replication.
 
-Tanishk Yadav, NYU Tandon School of Engineering · [tanishkyadav.me](https://www.tanishkyadav.me)
+<br>
+
+<p align="center"><sub>Tanishk Yadav · MS Financial Engineering, New York University · <a href="https://www.tanishkyadav.me">tanishkyadav.me</a></sub></p>
